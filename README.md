@@ -1,2 +1,3 @@
-# joao-no-bacen
-Página de estudos para concurso do Banco Central
+# João no Bacen
+
+Plataforma de estudos para o concurso de Técnico do Banco Central (FGV).
